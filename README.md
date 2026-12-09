@@ -11,7 +11,7 @@
 
 <br>
 
-[![(8).jpg](https://i.postimg.cc/GhMFvLnc/(8).jpg)](https://postimg.cc/3dv0THw6)
+[![(7).jpg](https://i.postimg.cc/02kRpjqT/(7).jpg)](https://postimg.cc/dDxxFq36)
 ## ۶ৎ "𝘌𝘷𝘦𝘯 𝘪𝘧 𝘵𝘩𝘦𝘳𝘦'𝘴 𝘯𝘰𝘵𝘩𝘪𝘯𝘨 𝘭𝘦𝘧𝘵 𝘰𝘧 𝘮𝘦, 𝘐 𝘸𝘪𝘭𝘭 𝘸𝘪𝘯 𝘵𝘩𝘦 𝘸𝘢𝘺 𝘐 𝘸𝘢𝘯𝘵 𝘵𝘰!"🎇
 [![(10).jpg](https://i.postimg.cc/FR8RhB2L/(10).jpg)](https://postimg.cc/Hc0H2BWY)
 ## ۶ৎ Bad anger issues and blunt. Keep that in mind when interacting.
@@ -43,7 +43,6 @@
 ## ۶ৎ HEAVY Bakugo, Present Mic, and Paintbrush Fictkin.
 ####  ۶ৎ Tom/Rody Soul self shipper/ oc x canon!
 [![(4).gif](https://i.postimg.cc/ydTLh6xZ/(4).gif)](https://postimg.cc/Vrd9m8jf)
-[![(8).jpg](https://i.postimg.cc/13JRdwdq/(8).jpg)](https://postimg.cc/zyH1bb8z)
 ### ۶ৎ C+H encouraged!
 [![(9).jpg](https://i.postimg.cc/Gm0v2whC/(9).jpg)](https://postimg.cc/CzNRP2qP)
 
